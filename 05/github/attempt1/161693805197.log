@@ -1,0 +1,253 @@
+﻿2026-12-28T11:24:37.2826527Z Current runner version: '2.338.2'
+2026-12-28T11:24:37.2851737Z ##[group]Runner Image Provisioner
+2026-12-28T11:24:37.2852712Z Hosted Compute Agent
+2026-12-28T11:24:37.2853587Z Version: 20261111.635
+2026-12-28T11:24:37.2854245Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-28T11:24:37.2854975Z Build Date: 2026-11-11T01:49:01Z
+2026-12-28T11:24:37.2855642Z Worker ID: {93a38184-7b29-4867-8071-2d1f7e692830}
+2026-12-28T11:24:37.2856411Z Region: us-east-1
+2026-12-28T11:24:37.2856942Z Cloud: AWS
+2026-12-28T11:24:37.2857779Z ##[endgroup]
+2026-12-28T11:24:37.2859638Z ##[group]Operating System
+2026-12-28T11:24:37.2860332Z Ubuntu
+2026-12-28T11:24:37.2860893Z 24.04.5
+2026-12-28T11:24:37.2861366Z LTS
+2026-12-28T11:24:37.2861870Z ##[endgroup]
+2026-12-28T11:24:37.2862361Z ##[group]Runner Image
+2026-12-28T11:24:37.2863208Z Image: ubuntu-24.04
+2026-12-28T11:24:37.2863811Z Version: 20261129.29.1
+2026-12-28T11:24:37.2865129Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-28T11:24:37.2866631Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-28T11:24:37.2867581Z ##[endgroup]
+2026-12-28T11:24:37.2868629Z ##[group]GITHUB_TOKEN Permissions
+2026-12-28T11:24:37.2870836Z Contents: read
+2026-12-28T11:24:37.2871401Z Metadata: read
+2026-12-28T11:24:37.2872007Z ##[endgroup]
+2026-12-28T11:24:37.2874434Z Secret source: Actions
+2026-12-28T11:24:37.2875394Z Cache mode: write
+2026-12-28T11:24:37.2876226Z Prepare workflow directory
+2026-12-28T11:24:37.3205868Z Prepare all required actions
+2026-12-28T11:24:37.3280158Z Getting action download info
+2026-12-28T11:24:37.5415671Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-28T11:24:38.4526019Z Download action repository 'actions/download-artifact@v4' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+2026-12-28T11:24:38.5865609Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-28T11:24:38.8732341Z Complete job name: verify
+2026-12-28T11:24:38.9374709Z ##[group]Run actions/checkout@v4
+2026-12-28T11:24:38.9375549Z with:
+2026-12-28T11:24:38.9375945Z   repository: MrFandore/Portirovanie_PO
+2026-12-28T11:24:38.9379483Z   token: ***
+2026-12-28T11:24:38.9379880Z   ssh-strict: true
+2026-12-28T11:24:38.9380260Z   ssh-user: git
+2026-12-28T11:24:38.9380662Z   persist-credentials: true
+2026-12-28T11:24:38.9381082Z   clean: true
+2026-12-28T11:24:38.9381477Z   sparse-checkout-cone-mode: true
+2026-12-28T11:24:38.9381974Z   fetch-depth: 1
+2026-12-28T11:24:38.9382356Z   fetch-tags: false
+2026-12-28T11:24:38.9382756Z   show-progress: true
+2026-12-28T11:24:38.9383374Z   lfs: false
+2026-12-28T11:24:38.9383747Z   submodules: false
+2026-12-28T11:24:38.9384163Z   set-safe-directory: true
+2026-12-28T11:24:38.9384594Z   allow-unsafe-pr-checkout: false
+2026-12-28T11:24:38.9385263Z ##[endgroup]
+2026-12-28T11:24:40.1039766Z Syncing repository: MrFandore/Portirovanie_PO
+2026-12-28T11:24:40.1042577Z ##[group]Getting Git version info
+2026-12-28T11:24:40.1044492Z Working directory is '/home/runner/work/Portirovanie_PO/Portirovanie_PO'
+2026-12-28T11:24:40.1046800Z [command]/usr/bin/git version
+2026-12-28T11:24:40.1524250Z git version 2.56.1
+2026-12-28T11:24:40.1541262Z ##[endgroup]
+2026-12-28T11:24:40.1551472Z Temporarily overriding HOME='/home/runner/work/_temp/d905232c-6608-4df1-92eb-6cf05cc8f806' before making global git config changes
+2026-12-28T11:24:40.1555753Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-28T11:24:40.1559026Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Portirovanie_PO/Portirovanie_PO
+2026-12-28T11:24:40.1938773Z Deleting the contents of '/home/runner/work/Portirovanie_PO/Portirovanie_PO'
+2026-12-28T11:24:40.1945433Z ##[group]Initializing the repository
+2026-12-28T11:24:40.1949487Z [command]/usr/bin/git init /home/runner/work/Portirovanie_PO/Portirovanie_PO
+2026-12-28T11:24:40.2074227Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-28T11:24:40.2076589Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-28T11:24:40.2078658Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-28T11:24:40.2080292Z hint: call:
+2026-12-28T11:24:40.2081144Z hint:
+2026-12-28T11:24:40.2082224Z hint: 	git config --global init.defaultBranch <name>
+2026-12-28T11:24:40.2083600Z hint:
+2026-12-28T11:24:40.2084752Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-28T11:24:40.2086519Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-28T11:24:40.2087917Z hint:
+2026-12-28T11:24:40.2088784Z hint: 	git branch -m <name>
+2026-12-28T11:24:40.2089768Z hint:
+2026-12-28T11:24:40.2091254Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-28T11:24:40.2093688Z Initialized empty Git repository in /home/runner/work/Portirovanie_PO/Portirovanie_PO/.git/
+2026-12-28T11:24:40.2097415Z [command]/usr/bin/git remote add origin https://github.com/MrFandore/Portirovanie_PO
+2026-12-28T11:24:40.2149338Z ##[endgroup]
+2026-12-28T11:24:40.2150906Z ##[group]Disabling automatic garbage collection
+2026-12-28T11:24:40.2152189Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-28T11:24:40.2175435Z ##[endgroup]
+2026-12-28T11:24:40.2176874Z ##[group]Setting up auth
+2026-12-28T11:24:40.2179538Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-28T11:24:40.2208806Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-28T11:24:40.3838673Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-28T11:24:40.3864170Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-28T11:24:40.4017274Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-28T11:24:40.4045221Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-28T11:24:40.4197785Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-28T11:24:40.4223364Z ##[endgroup]
+2026-12-28T11:24:40.4225225Z ##[group]Fetching the repository
+2026-12-28T11:24:40.4235926Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9a4aadaafe8cedaae1a6ddc833c750401c733fa2:refs/remotes/origin/ppo05-cloud-lab
+2026-12-28T11:24:40.7037657Z From https://github.com/MrFandore/Portirovanie_PO
+2026-12-28T11:24:40.7038640Z  * [new ref]         9a4aadaafe8cedaae1a6ddc833c750401c733fa2 -> origin/ppo05-cloud-lab
+2026-12-28T11:24:40.7041236Z ##[endgroup]
+2026-12-28T11:24:40.7041941Z ##[group]Determining the checkout info
+2026-12-28T11:24:40.7043878Z ##[endgroup]
+2026-12-28T11:24:40.7048884Z [command]/usr/bin/git sparse-checkout disable
+2026-12-28T11:24:40.7111926Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-28T11:24:40.7133296Z ##[group]Checking out the ref
+2026-12-28T11:24:40.7136148Z [command]/usr/bin/git checkout --progress --force -B ppo05-cloud-lab refs/remotes/origin/ppo05-cloud-lab
+2026-12-28T11:24:40.7193632Z Switched to a new branch 'ppo05-cloud-lab'
+2026-12-28T11:24:40.7200828Z branch 'ppo05-cloud-lab' set up to track 'origin/ppo05-cloud-lab'.
+2026-12-28T11:24:40.7203976Z ##[endgroup]
+2026-12-28T11:24:40.7236888Z [command]/usr/bin/git log -1 --format=%H
+2026-12-28T11:24:40.7254574Z 9a4aadaafe8cedaae1a6ddc833c750401c733fa2
+2026-12-28T11:24:40.7441231Z ##[group]Run actions/download-artifact@v4
+2026-12-28T11:24:40.7441568Z with:
+2026-12-28T11:24:40.7441855Z   name: input
+2026-12-28T11:24:40.7442223Z   path: input/
+2026-12-28T11:24:40.7442483Z   merge-multiple: false
+2026-12-28T11:24:40.7442786Z   repository: MrFandore/Portirovanie_PO
+2026-12-28T11:24:40.7443400Z   run-id: 52284723815
+2026-12-28T11:24:40.7443701Z ##[endgroup]
+2026-12-28T11:24:40.8614149Z Downloading single artifact
+2026-12-28T11:24:40.8819208Z (node:2199) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-28T11:24:40.8819942Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-28T11:24:40.9904458Z Preparing to download the following artifacts:
+2026-12-28T11:24:40.9905203Z - input (ID: 18046740059, Size: 84760, Expected Digest: sha256:5fec23094668dd046eb1a8313841d9fb0326d89356abe7b77ca97a430b17d796)
+2026-12-28T11:24:41.1335614Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-c3db1216-e48b-5fb8-9511-ef3c028f3f9d/artifacts/c96c6d5be8d08a12e7b5cdc1b207fa6b2430974c86803d8891675e76fd992c20.zip
+2026-12-28T11:24:41.1336667Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/input
+2026-12-28T11:24:41.1666806Z (node:2199) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-28T11:24:41.1758380Z SHA256 digest of downloaded artifact is 5fec23094668dd046eb1a8313841d9fb0326d89356abe7b77ca97a430b17d796
+2026-12-28T11:24:41.1758883Z Artifact download completed successfully.
+2026-12-28T11:24:41.1759298Z Total of 1 artifact(s) downloaded
+2026-12-28T11:24:41.1763238Z Download artifact has finished successfully
+2026-12-28T11:24:41.1893947Z ##[group]Run actions/download-artifact@v4
+2026-12-28T11:24:41.1894316Z with:
+2026-12-28T11:24:41.1894548Z   pattern: map-*
+2026-12-28T11:24:41.1894816Z   path: maps/
+2026-12-28T11:24:41.1895040Z   merge-multiple: false
+2026-12-28T11:24:41.1895307Z   repository: MrFandore/Portirovanie_PO
+2026-12-28T11:24:41.1895593Z   run-id: 52284723815
+2026-12-28T11:24:41.1895831Z ##[endgroup]
+2026-12-28T11:24:41.3106602Z (node:2212) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-28T11:24:41.3107899Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-28T11:24:41.4073636Z Found 14 artifact(s)
+2026-12-28T11:24:41.4074207Z Filtering artifacts by pattern 'map-*'
+2026-12-28T11:24:41.4088023Z Preparing to download the following artifacts:
+2026-12-28T11:24:41.4088693Z - map-3 (ID: 18046261081, Size: 863, Expected Digest: sha256:3e6d92153775195ec0dcde6dbb0bccada560f5e984a55f4a4ebbfccb229ff5ad)
+2026-12-28T11:24:41.4089668Z - map-1 (ID: 18046090839, Size: 856, Expected Digest: sha256:9e65ad1acffdb3eb975d0428a7b9c14226efdfb1fa8a3de0e2537b61289fc1ed)
+2026-12-28T11:24:41.4090275Z - map-2 (ID: 18046031655, Size: 858, Expected Digest: sha256:ac1e52218797d793448909a13326542845337baf6af37a526c083bb7f83eeec6)
+2026-12-28T11:24:41.4091013Z - map-0 (ID: 18045737177, Size: 864, Expected Digest: sha256:d0c1af75de81c1944aa046992ea9e036e5ce2a56c12596744a929c94a0b8dcad)
+2026-12-28T11:24:41.4091855Z - map-9 (ID: 18045617706, Size: 864, Expected Digest: sha256:3b5f575fb6e47abe69c9a905f9cb445dd916a2a3af76b92032f24d5dd60d7f33)
+2026-12-28T11:24:41.4092690Z - map-5 (ID: 18045243470, Size: 863, Expected Digest: sha256:bb40e8ffde9338bc78e3b617ff2e431f29d00b91d52ae3d4423eb0b0fff0e55a)
+2026-12-28T11:24:41.4093627Z - map-8 (ID: 18044754456, Size: 862, Expected Digest: sha256:72e45a6bd985439bcb7d67bb078c0717e79e427d34252316d0a331229276938d)
+2026-12-28T11:24:41.4094345Z - map-6 (ID: 18044748674, Size: 858, Expected Digest: sha256:c8c54bbaaa208a8d65480c05a68776850de45be5861b3350a8fdfaa6cd31e6f7)
+2026-12-28T11:24:41.4095081Z - map-7 (ID: 18044583430, Size: 862, Expected Digest: sha256:6759e66cd7a69a1e21800ef23bdb93f5277c342d679683e6b4f3a405aa34ef2c)
+2026-12-28T11:24:41.4095876Z - map-4 (ID: 18043489786, Size: 860, Expected Digest: sha256:8e82c261b3e256831a3a6b85995ea2cc629d3c3fd053de34b9cd08e562648aa0)
+2026-12-28T11:24:41.5492090Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-1ec93416-ea18-5079-8b05-8d49dc100eff/artifacts/e7a09620ad8bf7ab0d471643e00cdbb981abdb53af5c3a39a259e6e9ad85508d.zip
+2026-12-28T11:24:41.5493867Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/maps/map-3
+2026-12-28T11:24:41.5568627Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-d095e6d0-22ed-5794-842e-8568fb4adf11/artifacts/63eb55352e04f0450dd59b7032ba0f5575089ff651b1582ede9f078632890256.zip
+2026-12-28T11:24:41.5570171Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/maps/map-1
+2026-12-28T11:24:41.5658418Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-ea64ffb2-3ff4-5a85-b1ce-52df058a811a/artifacts/0f9c2632cfca3c386efee962f9d4e07f1eeb99eabe9647219dc7a20ffa8fc268.zip
+2026-12-28T11:24:41.5659957Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/maps/map-7
+2026-12-28T11:24:41.5724571Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-6b83da70-758b-59c4-b283-a21bc936fa97/artifacts/bc217e5922ccfa1cb49719308e2cc41ce3e3d70bcaf8308de011ca80d44c6cf9.zip
+2026-12-28T11:24:41.5726683Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/maps/map-5
+2026-12-28T11:24:41.5769562Z (node:2212) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-28T11:24:41.5792782Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-6b6def1c-1585-5a22-a328-325ecf7aca42/artifacts/db65ebd7ae0d4c1e7e9e828dcdf9d7b3ed0ae3c3e70599e6a3d380f30e2a6f33.zip
+2026-12-28T11:24:41.5794083Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/maps/map-4
+2026-12-28T11:24:41.5797260Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-2d2353a6-5e73-54ba-bc9f-0f2b2f2cdc8d/artifacts/14f4515562faee7b2762c3f023afd6cbcb824cfbc9b0ef1dcd4efd3479e0d813.zip
+2026-12-28T11:24:41.5798292Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/maps/map-9
+2026-12-28T11:24:41.5836716Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-d011cc1c-55cd-577c-b0e9-32328853bd4f/artifacts/d268c6a738f168f614426b21b64af2e96d8f0e2b7324d3113e159b6dff280b5a.zip
+2026-12-28T11:24:41.5838110Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/maps/map-0
+2026-12-28T11:24:41.5872345Z SHA256 digest of downloaded artifact is 3e6d92153775195ec0dcde6dbb0bccada560f5e984a55f4a4ebbfccb229ff5ad
+2026-12-28T11:24:41.5873163Z Artifact download completed successfully.
+2026-12-28T11:24:41.5878052Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-eb96c612-4602-5b18-8029-b0c15664f093/artifacts/a8b40150fdf48a1f6784aeeb0992db9a16e4341eae85ab0dee977d640c2473db.zip
+2026-12-28T11:24:41.5879140Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/maps/map-6
+2026-12-28T11:24:41.5901309Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-af57002d-a49f-5e63-80fa-325391788789/artifacts/872a35b8198f8ad8d832686a7b088c7283b191316e04334aa01719d11cf574f8.zip
+2026-12-28T11:24:41.5902570Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/maps/map-8
+2026-12-28T11:24:41.5930238Z SHA256 digest of downloaded artifact is 9e65ad1acffdb3eb975d0428a7b9c14226efdfb1fa8a3de0e2537b61289fc1ed
+2026-12-28T11:24:41.5931259Z Artifact download completed successfully.
+2026-12-28T11:24:41.5946049Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-4560cbab-5acb-5868-b1a5-8778a0d70256/artifacts/efbdb02922f499ce56f97b44bc0cd32535de195595fb9e75a8961d51f8d3a476.zip
+2026-12-28T11:24:41.5947827Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/maps/map-2
+2026-12-28T11:24:41.6019974Z SHA256 digest of downloaded artifact is 8e82c261b3e256831a3a6b85995ea2cc629d3c3fd053de34b9cd08e562648aa0
+2026-12-28T11:24:41.6021040Z Artifact download completed successfully.
+2026-12-28T11:24:41.6071281Z SHA256 digest of downloaded artifact is c8c54bbaaa208a8d65480c05a68776850de45be5861b3350a8fdfaa6cd31e6f7
+2026-12-28T11:24:41.6072142Z Artifact download completed successfully.
+2026-12-28T11:24:41.6089969Z SHA256 digest of downloaded artifact is 6759e66cd7a69a1e21800ef23bdb93f5277c342d679683e6b4f3a405aa34ef2c
+2026-12-28T11:24:41.6090702Z Artifact download completed successfully.
+2026-12-28T11:24:41.6093669Z SHA256 digest of downloaded artifact is ac1e52218797d793448909a13326542845337baf6af37a526c083bb7f83eeec6
+2026-12-28T11:24:41.6094589Z Artifact download completed successfully.
+2026-12-28T11:24:41.6095983Z SHA256 digest of downloaded artifact is bb40e8ffde9338bc78e3b617ff2e431f29d00b91d52ae3d4423eb0b0fff0e55a
+2026-12-28T11:24:41.6096815Z Artifact download completed successfully.
+2026-12-28T11:24:41.6139865Z SHA256 digest of downloaded artifact is d0c1af75de81c1944aa046992ea9e036e5ce2a56c12596744a929c94a0b8dcad
+2026-12-28T11:24:41.6140510Z Artifact download completed successfully.
+2026-12-28T11:24:41.6141090Z SHA256 digest of downloaded artifact is 3b5f575fb6e47abe69c9a905f9cb445dd916a2a3af76b92032f24d5dd60d7f33
+2026-12-28T11:24:41.6141632Z Artifact download completed successfully.
+2026-12-28T11:24:41.6251788Z SHA256 digest of downloaded artifact is 72e45a6bd985439bcb7d67bb078c0717e79e427d34252316d0a331229276938d
+2026-12-28T11:24:41.6252311Z Artifact download completed successfully.
+2026-12-28T11:24:41.6252794Z Total of 10 artifact(s) downloaded
+2026-12-28T11:24:41.6256347Z Download artifact has finished successfully
+2026-12-28T11:24:41.6383632Z ##[group]Run actions/download-artifact@v4
+2026-12-28T11:24:41.6384308Z with:
+2026-12-28T11:24:41.6384662Z   pattern: reduce-*
+2026-12-28T11:24:41.6385004Z   path: reducers/
+2026-12-28T11:24:41.6385314Z   merge-multiple: false
+2026-12-28T11:24:41.6385678Z   repository: MrFandore/Portirovanie_PO
+2026-12-28T11:24:41.6386036Z   run-id: 52284723815
+2026-12-28T11:24:41.6386377Z ##[endgroup]
+2026-12-28T11:24:41.7642806Z (node:2227) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-28T11:24:41.7643834Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-28T11:24:41.8712193Z Found 14 artifact(s)
+2026-12-28T11:24:41.8714238Z Filtering artifacts by pattern 'reduce-*'
+2026-12-28T11:24:41.8726754Z Preparing to download the following artifacts:
+2026-12-28T11:24:41.8728095Z - reduce-2 (ID: 18046326032, Size: 492, Expected Digest: sha256:6b6e9537e1a6c98b0fc46aeefdf761acdfe3f4337e9a9b114cc260f8cf9ee0ed)
+2026-12-28T11:24:41.8729420Z - reduce-0 (ID: 18044329234, Size: 513, Expected Digest: sha256:0722310331e9c43ce80cc856ae4ab7dd2970ba5899ab526d0b7f21812bbdcf51)
+2026-12-28T11:24:41.8730646Z - reduce-1 (ID: 18044293954, Size: 486, Expected Digest: sha256:65ce7acec8aca93c70b28e5f61bc0d281796aba0d69bfade22b017d4cf1ca437)
+2026-12-28T11:24:42.0126578Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-0d2fbaa9-4058-5b12-b872-04370fb23390/artifacts/349aa8b686a9588d69b4d71d6a75130cc69610d24d0afd60dd085b825af2d5c4.zip
+2026-12-28T11:24:42.0128599Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/reducers/reduce-0
+2026-12-28T11:24:42.0314434Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-a32add23-2cac-596b-8084-8016247a3ac4/artifacts/525e3fd200243c3a3381594120dae0ebc8b8d5aa97ddf9e0c622523ae440aa6b.zip
+2026-12-28T11:24:42.0316054Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/reducers/reduce-1
+2026-12-28T11:24:42.0376836Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/392334c7-b35e-89f4-965b-53f97af836f5/workflow-job-run-505c5be4-3a76-5841-aeeb-8bf44f9de37b/artifacts/ab4eac6f5347816c67690d93dedccf0f57126e2ffe02999554ebd8f79f63dfd2.zip
+2026-12-28T11:24:42.0379890Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/reducers/reduce-2
+2026-12-28T11:24:42.0418616Z (node:2227) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-28T11:24:42.0471627Z SHA256 digest of downloaded artifact is 0722310331e9c43ce80cc856ae4ab7dd2970ba5899ab526d0b7f21812bbdcf51
+2026-12-28T11:24:42.0472718Z Artifact download completed successfully.
+2026-12-28T11:24:42.0604189Z SHA256 digest of downloaded artifact is 65ce7acec8aca93c70b28e5f61bc0d281796aba0d69bfade22b017d4cf1ca437
+2026-12-28T11:24:42.0604860Z Artifact download completed successfully.
+2026-12-28T11:24:42.0709555Z SHA256 digest of downloaded artifact is 6b6e9537e1a6c98b0fc46aeefdf761acdfe3f4337e9a9b114cc260f8cf9ee0ed
+2026-12-28T11:24:42.0710470Z Artifact download completed successfully.
+2026-12-28T11:24:42.0711044Z Total of 3 artifact(s) downloaded
+2026-12-28T11:24:42.0714988Z Download artifact has finished successfully
+2026-12-28T11:24:42.0823164Z ##[group]Run python3 experiment.py verify opt
+2026-12-28T11:24:42.0823760Z [36;1mpython3 experiment.py verify opt[0m
+2026-12-28T11:24:42.3235836Z shell: /usr/bin/bash -e {0}
+2026-12-28T11:24:42.3236336Z ##[endgroup]
+2026-12-28T11:24:42.4634422Z Traceback (most recent call last):
+2026-12-28T11:24:42.4635308Z   File "/home/runner/work/Portirovanie_PO/Portirovanie_PO/experiment.py", line 119, in <module>
+2026-12-28T11:24:42.4635856Z     elif stage=='verify':verify(sys.argv[2])
+2026-12-28T11:24:42.4636246Z                          ^^^^^^^^^^^^^^^^^^^
+2026-12-28T11:24:42.4636729Z   File "/home/runner/work/Portirovanie_PO/Portirovanie_PO/experiment.py", line 85, in verify
+2026-12-28T11:24:42.4637258Z     assert len({x['host'] for x in maps})==10
+2026-12-28T11:24:42.4637648Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-28T11:24:42.4638027Z AssertionError
+2026-12-28T11:24:42.4788762Z ##[error]Process completed with exit code 1.
+2026-12-28T11:24:42.4897380Z Post job cleanup.
+2026-12-28T11:24:42.5552609Z [command]/usr/bin/git version
+2026-12-28T11:24:42.5583132Z git version 2.56.1
+2026-12-28T11:24:42.5607254Z Temporarily overriding HOME='/home/runner/work/_temp/feb5199b-f313-490b-a887-287325f78c41' before making global git config changes
+2026-12-28T11:24:42.5608528Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-28T11:24:42.5611805Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Portirovanie_PO/Portirovanie_PO
+2026-12-28T11:24:42.5640161Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-28T11:24:42.5670621Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-28T11:24:42.5834006Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-28T11:24:42.5870400Z http.https://github.com/.extraheader
+2026-12-28T11:24:42.5880524Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-28T11:24:42.5906664Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-28T11:24:42.6069303Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-28T11:24:42.6095610Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-28T11:24:42.6379758Z Cleaning up orphan processes
+2026-12-28T11:24:42.6635833Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/download-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

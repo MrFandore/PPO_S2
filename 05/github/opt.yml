@@ -1,0 +1,82 @@
+name: PPO05 opt
+on:
+  push:
+    branches: [ppo05-cloud-lab]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 experiment.py prepare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: input
+          path: input/
+          retention-days: 7
+  map:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: input
+          path: input/
+      - run: python3 experiment.py map opt ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: map-${{ matrix.shard }}
+          path: mapout/
+          retention-days: 7
+  reduce:
+    needs: map
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        partition: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: map-*
+          path: maps/
+      - run: python3 experiment.py reduce opt ${{ matrix.partition }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reduce-${{ matrix.partition }}
+          path: reduceout/
+          retention-days: 7
+  verify:
+    needs: reduce
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: input
+          path: input/
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: map-*
+          path: maps/
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: reduce-*
+          path: reducers/
+      - run: python3 experiment.py verify opt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: proof-opt
+          path: evidence/
+          retention-days: 7

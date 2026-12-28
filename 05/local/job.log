@@ -1,0 +1,14 @@
+No configs found; falling back on auto-configuration
+No configs specified for local runner
+Creating temp directory /tmp/job.agent.20261228.010024.991284
+Running step 1 of 1...
+
+Counters: 3
+	HTTP
+		200=3294
+		404=3414
+		500=3292
+
+job output is in /tmp/job.agent.20261228.010024.991284/output
+Streaming final output from /tmp/job.agent.20261228.010024.991284/output...
+Removing temp directory /tmp/job.agent.20261228.010024.991284...

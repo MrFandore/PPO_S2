@@ -1,0 +1,287 @@
+[
+  {
+    "id": 18046670120,
+    "name": "input",
+    "size_in_bytes": 84830,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18046670120",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18046670120/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:20Z",
+    "expires_at": "2027-01-04T11:26:19Z",
+    "updated_at": "2026-12-28T11:26:20Z",
+    "digest": "sha256:109ad7e4462e07fa040fcb6b0f468af1d2e601f280e00193fedba2a24937e2da",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18046615257,
+    "name": "reduce-2",
+    "size_in_bytes": 562,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18046615257",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18046615257/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:55Z",
+    "expires_at": "2027-01-04T11:26:54Z",
+    "updated_at": "2026-12-28T11:26:55Z",
+    "digest": "sha256:eaa016a3f17010ca41fbf5b6f5244b054193400e5dec9659491d1b1aec9ee282",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18046420625,
+    "name": "map-1",
+    "size_in_bytes": 924,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18046420625",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18046420625/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:39Z",
+    "expires_at": "2027-01-04T11:26:38Z",
+    "updated_at": "2026-12-28T11:26:39Z",
+    "digest": "sha256:d2c6e8e90073a3fb80909856690d342fa24dafcbdf3973c3f275cf310e34761a",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18046096924,
+    "name": "reduce-1",
+    "size_in_bytes": 560,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18046096924",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18046096924/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:55Z",
+    "expires_at": "2027-01-04T11:26:55Z",
+    "updated_at": "2026-12-28T11:26:55Z",
+    "digest": "sha256:dd5b51adfe149eeca44be37121b7caa8c1afccc01e3714d9999f9187a45bd135",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18045977224,
+    "name": "map-5",
+    "size_in_bytes": 932,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18045977224",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18045977224/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:42Z",
+    "expires_at": "2027-01-04T11:26:41Z",
+    "updated_at": "2026-12-28T11:26:42Z",
+    "digest": "sha256:24e3b9d97c6aee9c9cdffd3d805777e87a1cf0571972fe7f8843dfc3c65b36da",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18045761699,
+    "name": "map-2",
+    "size_in_bytes": 924,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18045761699",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18045761699/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:38Z",
+    "expires_at": "2027-01-04T11:26:37Z",
+    "updated_at": "2026-12-28T11:26:38Z",
+    "digest": "sha256:d3a889a66872635fd226274de69408acae0e648af1e38c57ce745cd040e6dda0",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18045746602,
+    "name": "map-3",
+    "size_in_bytes": 929,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18045746602",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18045746602/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:42Z",
+    "expires_at": "2027-01-04T11:26:41Z",
+    "updated_at": "2026-12-28T11:26:42Z",
+    "digest": "sha256:358cb2c5791cb2768183cc6ce01b20f1c9ab651e0da6dbf25cac9a1ba65b6fbb",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18044958139,
+    "name": "map-8",
+    "size_in_bytes": 930,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044958139",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044958139/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:39Z",
+    "expires_at": "2027-01-04T11:26:38Z",
+    "updated_at": "2026-12-28T11:26:39Z",
+    "digest": "sha256:c9c5e6529d696096ea7fd7189e059ebec70ec43410621ff9c9ab6097c09fcc29",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18044734165,
+    "name": "map-6",
+    "size_in_bytes": 925,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044734165",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044734165/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:38Z",
+    "expires_at": "2027-01-04T11:26:38Z",
+    "updated_at": "2026-12-28T11:26:38Z",
+    "digest": "sha256:ea55117a34240c8945700c9b5528557ae003dec7690f5a9f46fb7e3440e5d37f",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18044424444,
+    "name": "reduce-0",
+    "size_in_bytes": 587,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044424444",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044424444/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:56Z",
+    "expires_at": "2027-01-04T11:26:55Z",
+    "updated_at": "2026-12-28T11:26:56Z",
+    "digest": "sha256:f62967b6de7693f6440019dc43b07ee17f6558bc0fef4a406e3537379923163b",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18044304112,
+    "name": "map-9",
+    "size_in_bytes": 926,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044304112",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044304112/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:45Z",
+    "expires_at": "2027-01-04T11:26:45Z",
+    "updated_at": "2026-12-28T11:26:45Z",
+    "digest": "sha256:b07cf111b8741db8f865a60f394d0a29273dd9718e2f90d6ea2a4555a65dae29",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18044299206,
+    "name": "proof-opt",
+    "size_in_bytes": 2120,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044299206",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044299206/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:27:06Z",
+    "expires_at": "2027-01-04T11:27:06Z",
+    "updated_at": "2026-12-28T11:27:06Z",
+    "digest": "sha256:c9e1d33d707ea0ff2809d14af34103990cc1e372e619b528e502ce370252c28b",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18044283830,
+    "name": "map-4",
+    "size_in_bytes": 927,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044283830",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18044283830/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:35Z",
+    "expires_at": "2027-01-04T11:26:35Z",
+    "updated_at": "2026-12-28T11:26:35Z",
+    "digest": "sha256:ce27815963b223946eb9ae916479f6d68ca86d29a6c4b4adc05110b42f0bd4df",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18043619944,
+    "name": "map-7",
+    "size_in_bytes": 928,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18043619944",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18043619944/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:41Z",
+    "expires_at": "2027-01-04T11:26:41Z",
+    "updated_at": "2026-12-28T11:26:41Z",
+    "digest": "sha256:013fd0dd62880dd1af0b599b7d1a6d4a577ac5b18a6a4b17795737a85aef9d4b",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  },
+  {
+    "id": 18043604612,
+    "name": "map-0",
+    "size_in_bytes": 929,
+    "url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18043604612",
+    "archive_download_url": "https://api.github.com/repos/MrFandore/Portirovanie_PO/actions/artifacts/18043604612/zip",
+    "expired": false,
+    "created_at": "2026-12-28T11:26:45Z",
+    "expires_at": "2027-01-04T11:26:44Z",
+    "updated_at": "2026-12-28T11:26:45Z",
+    "digest": "sha256:2718299a744ed929182ce1a04d781579fc4cbc5207f5bcd94c6f5b2c6b32ef33",
+    "workflow_run": {
+      "id": 52285147474,
+      "repository_id": 1214278552,
+      "head_repository_id": 1214278552,
+      "head_branch": "ppo05-cloud-lab",
+      "head_sha": "99dd8c44431919263382dfc314903f3d32ad3c2a"
+    }
+  }
+]

@@ -1,0 +1,23 @@
+base 52285147468 success 13 jobs 13 original ZIPs: metadata digest equals actual ZIP SHA-256
+input 646157 bytes eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5
+distinct map boot IDs = 10; hostnames = 4; all logs and artifact metrics match
+map input/output 10000 10000 combine input/output 0 0
+shuffle records [10000] serialized bytes [97798] duration (s) 40.311547
+all result parts match 5 unique keys; 10000 GET; 6e3a4884e11a3786422ee8c34858c3375952abc941de6d5d502e90b239316f99
+/contact	2062
+/home	2062
+/login	1985
+/about	1979
+/products	1912
+opt 52285147474 success 15 jobs 15 original ZIPs: metadata digest equals actual ZIP SHA-256
+input 646157 bytes eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5
+distinct map boot IDs = 10; hostnames = 4; all logs and artifact metrics match
+map input/output 10000 10000 combine input/output 10000 50
+shuffle records [30, 10, 10] serialized bytes [350, 100, 140] duration (s) 46.449888
+all result parts match 5 unique keys; 10000 GET; 6e3a4884e11a3786422ee8c34858c3375952abc941de6d5d502e90b239316f99
+/contact	2062
+/home	2062
+/login	1985
+/about	1979
+/products	1912
+base-opt diff=0; local-cloud diff=0; all assertions passed

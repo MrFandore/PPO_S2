@@ -1,0 +1,11 @@
+GET /home?x=1 HTTP/1.1 ('/home', 200)
+GET /about HTTP/1.0 ('/about', 200)
+POST /login HTTP/1.1 None
+GET /x HTTP/... None
+'' SKIP
+'bad' SKIP
+'prefix user1 - - [26/Dec/2026:17:36:00] "GET /home HTTP/1.1" 200 2028' SKIP
+'' '' 0
+'/bad\tx\n/error\t2\t3\n/home\t1\n' '/home\t1\n' 2
+'/home\t1\n/about\t1\n/home\t1\n' '/home\t1\n/about\t1\n/home\t1\n' 0
+'/about\t1\n/home\t1\n/home\t1\n' '/about\t1\n/home\t2\n' 0

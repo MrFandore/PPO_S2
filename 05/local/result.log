@@ -1,0 +1,7 @@
+2026-12-28T01:00:23.857095+00:00 base seconds 0.2102 partitions [10000]
+1 10000 97798 {'/about': 1979, '/contact': 2062, '/home': 2062, '/login': 1985, '/products': 1912}
+2026-12-28T01:00:24.067716+00:00 control seconds 0.2447 partitions [6026, 2062, 1912]
+3 10000 97798 {'/about': 1979, '/contact': 2062, '/login': 1985, '/home': 2062, '/products': 1912}
+2026-12-28T01:00:24.312805+00:00 opt seconds 0.2556 partitions [30, 10, 10]
+3 50 590 {'/about': 1979, '/contact': 2062, '/login': 1985, '/home': 2062, '/products': 1912}
+Counter({'/about': 698, '/products': 677, '/home': 665, '/contact': 658, '/login': 596}) 3294

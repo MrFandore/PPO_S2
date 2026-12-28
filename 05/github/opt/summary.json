@@ -1,0 +1,411 @@
+{
+  "run_id": "52285147474",
+  "attempt": "1",
+  "runner": "GitHub Actions 1000000118",
+  "host": "runnervmdxvd2",
+  "python": "3.12.3",
+  "runner_environment": "github-hosted",
+  "boot_sha256": "915af4a1e16e0137e1c6b243a204a049389ee5ef9c44ca26512d49015a081283",
+  "stage": "verify",
+  "mode": "opt",
+  "utc": "2026-12-28T11:27:06.011901+00:00",
+  "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+  "map_jobs": 10,
+  "reduce_jobs": 3,
+  "map_input_records": 10000,
+  "map_output_records": 10000,
+  "combine_input_records": 10000,
+  "combine_output_records": 50,
+  "shuffle_records": [
+    30,
+    10,
+    10
+  ],
+  "shuffle_bytes": [
+    350,
+    100,
+    140
+  ],
+  "reduce_output_records": 5,
+  "result_sha256": "6e3a4884e11a3786422ee8c34858c3375952abc941de6d5d502e90b239316f99",
+  "result": {
+    "/about": 1979,
+    "/contact": 2062,
+    "/login": 1985,
+    "/home": 2062,
+    "/products": 1912
+  },
+  "independent_check": "equal",
+  "map_metrics": [
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000110",
+      "host": "runnervmdxvd2",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "0bb63317a7f80b7b04049479218d357c34c930384cffccccf2a016688a0bcb88",
+      "stage": "map",
+      "mode": "opt",
+      "shard": 0,
+      "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+      "map_input": 1000,
+      "map_output": 1000,
+      "combine_input": 1000,
+      "combine_output": 5,
+      "shuffle_records": [
+        3,
+        1,
+        1
+      ],
+      "shuffle_bytes": [
+        35,
+        10,
+        14
+      ],
+      "started_utc": "2026-12-28T11:26:43.928893+00:00",
+      "finished_utc": "2026-12-28T11:26:43.933140+00:00",
+      "seconds": 0.004244977000041672
+    },
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000103",
+      "host": "ip-10-0-140-80",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "969b01a937f11e1dc65ab4b09847f0d53b8afa1944ac55c3b5d04e619113dc00",
+      "stage": "map",
+      "mode": "opt",
+      "shard": 1,
+      "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+      "map_input": 1000,
+      "map_output": 1000,
+      "combine_input": 1000,
+      "combine_output": 5,
+      "shuffle_records": [
+        3,
+        1,
+        1
+      ],
+      "shuffle_bytes": [
+        35,
+        10,
+        14
+      ],
+      "started_utc": "2026-12-28T11:26:38.530732+00:00",
+      "finished_utc": "2026-12-28T11:26:38.533532+00:00",
+      "seconds": 0.0027970200000027035
+    },
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000105",
+      "host": "runnervmdxvd2",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "bedb84b1a30cf3345b769cdc55c32468cefefc6f63779f094f0a6c0446184a85",
+      "stage": "map",
+      "mode": "opt",
+      "shard": 2,
+      "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+      "map_input": 1000,
+      "map_output": 1000,
+      "combine_input": 1000,
+      "combine_output": 5,
+      "shuffle_records": [
+        3,
+        1,
+        1
+      ],
+      "shuffle_bytes": [
+        35,
+        10,
+        14
+      ],
+      "started_utc": "2026-12-28T11:26:37.290126+00:00",
+      "finished_utc": "2026-12-28T11:26:37.294202+00:00",
+      "seconds": 0.004072296999993341
+    },
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000111",
+      "host": "runnervmdxvd2",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "63cf8345d3cd56341bb5047daebfb11c29ac0df55abeab1c5497c02f901caf56",
+      "stage": "map",
+      "mode": "opt",
+      "shard": 3,
+      "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+      "map_input": 1000,
+      "map_output": 1000,
+      "combine_input": 1000,
+      "combine_output": 5,
+      "shuffle_records": [
+        3,
+        1,
+        1
+      ],
+      "shuffle_bytes": [
+        35,
+        10,
+        14
+      ],
+      "started_utc": "2026-12-28T11:26:41.467182+00:00",
+      "finished_utc": "2026-12-28T11:26:41.471038+00:00",
+      "seconds": 0.003852885000014794
+    },
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000104",
+      "host": "runnervmdxvd2",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "4aa850aaea6fdf486556dd310f4f7f6e18f584b9a264ddc49c79ae2e1678fca4",
+      "stage": "map",
+      "mode": "opt",
+      "shard": 4,
+      "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+      "map_input": 1000,
+      "map_output": 1000,
+      "combine_input": 1000,
+      "combine_output": 5,
+      "shuffle_records": [
+        3,
+        1,
+        1
+      ],
+      "shuffle_bytes": [
+        35,
+        10,
+        14
+      ],
+      "started_utc": "2026-12-28T11:26:34.960186+00:00",
+      "finished_utc": "2026-12-28T11:26:34.963273+00:00",
+      "seconds": 0.0030841349999946033
+    },
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000108",
+      "host": "ip-10-0-137-229",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "b9d4cb540d728cff6c220eef9f87a5975596e3c1709d0c677d03334bd0f9e8d1",
+      "stage": "map",
+      "mode": "opt",
+      "shard": 5,
+      "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+      "map_input": 1000,
+      "map_output": 1000,
+      "combine_input": 1000,
+      "combine_output": 5,
+      "shuffle_records": [
+        3,
+        1,
+        1
+      ],
+      "shuffle_bytes": [
+        35,
+        10,
+        14
+      ],
+      "started_utc": "2026-12-28T11:26:41.345316+00:00",
+      "finished_utc": "2026-12-28T11:26:41.348152+00:00",
+      "seconds": 0.0028341639999780455
+    },
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000109",
+      "host": "runnervmdxvd2",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "67769e70e0e67f7d8acb8038b8687c36e6a8a7a334e03e358c7e1dfa23d2fcf7",
+      "stage": "map",
+      "mode": "opt",
+      "shard": 6,
+      "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+      "map_input": 1000,
+      "map_output": 1000,
+      "combine_input": 1000,
+      "combine_output": 5,
+      "shuffle_records": [
+        3,
+        1,
+        1
+      ],
+      "shuffle_bytes": [
+        35,
+        10,
+        14
+      ],
+      "started_utc": "2026-12-28T11:26:38.241441+00:00",
+      "finished_utc": "2026-12-28T11:26:38.244933+00:00",
+      "seconds": 0.0034874400000006744
+    },
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000107",
+      "host": "ip-10-0-131-81",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "f808dda829b1a88c5cf2c004580db716464ee475dbc896b39f307a3d6aae8cfd",
+      "stage": "map",
+      "mode": "opt",
+      "shard": 7,
+      "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+      "map_input": 1000,
+      "map_output": 1000,
+      "combine_input": 1000,
+      "combine_output": 5,
+      "shuffle_records": [
+        3,
+        1,
+        1
+      ],
+      "shuffle_bytes": [
+        35,
+        10,
+        14
+      ],
+      "started_utc": "2026-12-28T11:26:41.314857+00:00",
+      "finished_utc": "2026-12-28T11:26:41.317666+00:00",
+      "seconds": 0.002805851999994502
+    },
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000106",
+      "host": "runnervmdxvd2",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "6d58221fe234b85b192d7738fe0aec9495343d85d4062e88daa65b8e8916ebe3",
+      "stage": "map",
+      "mode": "opt",
+      "shard": 8,
+      "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+      "map_input": 1000,
+      "map_output": 1000,
+      "combine_input": 1000,
+      "combine_output": 5,
+      "shuffle_records": [
+        3,
+        1,
+        1
+      ],
+      "shuffle_bytes": [
+        35,
+        10,
+        14
+      ],
+      "started_utc": "2026-12-28T11:26:38.334712+00:00",
+      "finished_utc": "2026-12-28T11:26:38.338697+00:00",
+      "seconds": 0.0039811090000512195
+    },
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000112",
+      "host": "runnervmdxvd2",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "894c743e3bfc7527f2ff2ee2dac3cd40ef31d90f1ee17f1ac5363afae991b873",
+      "stage": "map",
+      "mode": "opt",
+      "shard": 9,
+      "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+      "map_input": 1000,
+      "map_output": 1000,
+      "combine_input": 1000,
+      "combine_output": 5,
+      "shuffle_records": [
+        3,
+        1,
+        1
+      ],
+      "shuffle_bytes": [
+        35,
+        10,
+        14
+      ],
+      "started_utc": "2026-12-28T11:26:44.925084+00:00",
+      "finished_utc": "2026-12-28T11:26:44.928747+00:00",
+      "seconds": 0.003660926999998537
+    }
+  ],
+  "reduce_metrics": [
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000115",
+      "host": "runnervmdxvd2",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "97ce2f79195eda206a9d5a645d7fb46fd08295424a32b9fe6a1d37b54501a6c1",
+      "stage": "reduce",
+      "mode": "opt",
+      "partition": 0,
+      "reduce_input": 30,
+      "reduce_input_bytes": 350,
+      "reduce_output": 3,
+      "started_utc": "2026-12-28T11:26:55.654836+00:00",
+      "finished_utc": "2026-12-28T11:26:55.655584+00:00",
+      "seconds": 0.0007434009999940372
+    },
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000116",
+      "host": "runnervmdxvd2",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "c8d19b961931cc4d2baf989f7757a89556792a9adb224c5c0c2e8faa9306a9c3",
+      "stage": "reduce",
+      "mode": "opt",
+      "partition": 1,
+      "reduce_input": 10,
+      "reduce_input_bytes": 100,
+      "reduce_output": 1,
+      "started_utc": "2026-12-28T11:26:54.879574+00:00",
+      "finished_utc": "2026-12-28T11:26:54.880547+00:00",
+      "seconds": 0.0009664690000050769
+    },
+    {
+      "run_id": "52285147474",
+      "attempt": "1",
+      "runner": "GitHub Actions 1000000117",
+      "host": "runnervmdxvd2",
+      "python": "3.12.3",
+      "runner_environment": "github-hosted",
+      "boot_sha256": "87a3ff830cf7b5352e51d10c0d00c43f1b656ceea76b5e5c6c246b30cb64cfb1",
+      "stage": "reduce",
+      "mode": "opt",
+      "partition": 2,
+      "reduce_input": 10,
+      "reduce_input_bytes": 140,
+      "reduce_output": 1,
+      "started_utc": "2026-12-28T11:26:54.319534+00:00",
+      "finished_utc": "2026-12-28T11:26:54.320134+00:00",
+      "seconds": 0.0005960139999956482
+    }
+  ],
+  "prepare": {
+    "run_id": "52285147474",
+    "attempt": "1",
+    "runner": "GitHub Actions 1000000092",
+    "host": "ip-10-0-131-37",
+    "python": "3.12.3",
+    "runner_environment": "github-hosted",
+    "boot_sha256": "d5100f0d04b4eca93828d1a77be4ae030c317af573f9d0744cd7a5859404cc2d",
+    "stage": "prepare",
+    "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5",
+    "records": 10000,
+    "bytes": 646157,
+    "utc": "2026-12-28T11:26:19.562013+00:00"
+  }
+}

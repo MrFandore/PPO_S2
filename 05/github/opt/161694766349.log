@@ -1,0 +1,172 @@
+﻿2026-12-28T11:26:35.0273334Z Current runner version: '2.338.2'
+2026-12-28T11:26:35.0299021Z ##[group]Runner Image Provisioner
+2026-12-28T11:26:35.0299963Z Hosted Compute Agent
+2026-12-28T11:26:35.0300691Z Version: 20261111.635
+2026-12-28T11:26:35.0301354Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-28T11:26:35.0302207Z Build Date: 2026-11-11T01:49:01Z
+2026-12-28T11:26:35.0302971Z Worker ID: {3ab2b43c-b37a-4a06-9704-47d831460dee}
+2026-12-28T11:26:35.0303694Z Region: westus2
+2026-12-28T11:26:35.0304284Z Cloud: Azure
+2026-12-28T11:26:35.0304894Z ##[endgroup]
+2026-12-28T11:26:35.0307131Z ##[group]Operating System
+2026-12-28T11:26:35.0307931Z Ubuntu
+2026-12-28T11:26:35.0308490Z 24.04.5
+2026-12-28T11:26:35.0309120Z LTS
+2026-12-28T11:26:35.0309684Z ##[endgroup]
+2026-12-28T11:26:35.0310262Z ##[group]Runner Image
+2026-12-28T11:26:35.0310931Z Image: ubuntu-24.04
+2026-12-28T11:26:35.0311516Z Version: 20261129.29.1
+2026-12-28T11:26:35.0312859Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-28T11:26:35.0314393Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-28T11:26:35.0316032Z ##[endgroup]
+2026-12-28T11:26:35.0317221Z ##[group]GITHUB_TOKEN Permissions
+2026-12-28T11:26:35.0319564Z Contents: read
+2026-12-28T11:26:35.0320218Z Metadata: read
+2026-12-28T11:26:35.0320924Z ##[endgroup]
+2026-12-28T11:26:35.0323117Z Secret source: Actions
+2026-12-28T11:26:35.0324220Z Cache mode: write
+2026-12-28T11:26:35.0324969Z Prepare workflow directory
+2026-12-28T11:26:35.0731614Z Prepare all required actions
+2026-12-28T11:26:35.0808590Z Getting action download info
+2026-12-28T11:26:35.4947224Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-28T11:26:35.6491525Z Download action repository 'actions/download-artifact@v4' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+2026-12-28T11:26:35.8630036Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-28T11:26:36.1667209Z Complete job name: map (8)
+2026-12-28T11:26:36.2523056Z ##[group]Run actions/checkout@v4
+2026-12-28T11:26:36.2524158Z with:
+2026-12-28T11:26:36.2524679Z   repository: MrFandore/Portirovanie_PO
+2026-12-28T11:26:36.2529248Z   token: ***
+2026-12-28T11:26:36.2529774Z   ssh-strict: true
+2026-12-28T11:26:36.2530266Z   ssh-user: git
+2026-12-28T11:26:36.2530767Z   persist-credentials: true
+2026-12-28T11:26:36.2531306Z   clean: true
+2026-12-28T11:26:36.2531827Z   sparse-checkout-cone-mode: true
+2026-12-28T11:26:36.2532403Z   fetch-depth: 1
+2026-12-28T11:26:36.2532881Z   fetch-tags: false
+2026-12-28T11:26:36.2533375Z   show-progress: true
+2026-12-28T11:26:36.2533866Z   lfs: false
+2026-12-28T11:26:36.2534334Z   submodules: false
+2026-12-28T11:26:36.2534837Z   set-safe-directory: true
+2026-12-28T11:26:36.2535396Z   allow-unsafe-pr-checkout: false
+2026-12-28T11:26:36.2536581Z ##[endgroup]
+2026-12-28T11:26:36.5663346Z Syncing repository: MrFandore/Portirovanie_PO
+2026-12-28T11:26:36.5665401Z ##[group]Getting Git version info
+2026-12-28T11:26:36.5667297Z Working directory is '/home/runner/work/Portirovanie_PO/Portirovanie_PO'
+2026-12-28T11:26:36.5668702Z [command]/usr/bin/git version
+2026-12-28T11:26:36.5806850Z git version 2.56.1
+2026-12-28T11:26:36.5816789Z ##[endgroup]
+2026-12-28T11:26:36.5834351Z Temporarily overriding HOME='/home/runner/work/_temp/0b3c3c7a-509c-4570-9856-a814af44d922' before making global git config changes
+2026-12-28T11:26:36.5837051Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-28T11:26:36.5840380Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Portirovanie_PO/Portirovanie_PO
+2026-12-28T11:26:36.5897938Z Deleting the contents of '/home/runner/work/Portirovanie_PO/Portirovanie_PO'
+2026-12-28T11:26:36.5904252Z ##[group]Initializing the repository
+2026-12-28T11:26:36.5909281Z [command]/usr/bin/git init /home/runner/work/Portirovanie_PO/Portirovanie_PO
+2026-12-28T11:26:36.6044752Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-28T11:26:36.6047294Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-28T11:26:36.6049216Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-28T11:26:36.6050757Z hint: call:
+2026-12-28T11:26:36.6051793Z hint:
+2026-12-28T11:26:36.6052731Z hint: 	git config --global init.defaultBranch <name>
+2026-12-28T11:26:36.6053436Z hint:
+2026-12-28T11:26:36.6054047Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-28T11:26:36.6055564Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-28T11:26:36.6057057Z hint:
+2026-12-28T11:26:36.6057746Z hint: 	git branch -m <name>
+2026-12-28T11:26:36.6058607Z hint:
+2026-12-28T11:26:36.6059679Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-28T11:26:36.6061676Z Initialized empty Git repository in /home/runner/work/Portirovanie_PO/Portirovanie_PO/.git/
+2026-12-28T11:26:36.6087968Z [command]/usr/bin/git remote add origin https://github.com/MrFandore/Portirovanie_PO
+2026-12-28T11:26:36.6153398Z ##[endgroup]
+2026-12-28T11:26:36.6154284Z ##[group]Disabling automatic garbage collection
+2026-12-28T11:26:36.6155012Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-28T11:26:36.6190640Z ##[endgroup]
+2026-12-28T11:26:36.6191766Z ##[group]Setting up auth
+2026-12-28T11:26:36.6199338Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-28T11:26:36.6250582Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-28T11:26:36.6705531Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-28T11:26:36.6759832Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-28T11:26:36.7011106Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-28T11:26:36.7056547Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-28T11:26:36.7328920Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-28T11:26:36.7380652Z ##[endgroup]
+2026-12-28T11:26:36.7382033Z ##[group]Fetching the repository
+2026-12-28T11:26:36.7395182Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +99dd8c44431919263382dfc314903f3d32ad3c2a:refs/remotes/origin/ppo05-cloud-lab
+2026-12-28T11:26:37.0373208Z From https://github.com/MrFandore/Portirovanie_PO
+2026-12-28T11:26:37.0375341Z  * [new ref]         99dd8c44431919263382dfc314903f3d32ad3c2a -> origin/ppo05-cloud-lab
+2026-12-28T11:26:37.0379817Z ##[endgroup]
+2026-12-28T11:26:37.0381543Z ##[group]Determining the checkout info
+2026-12-28T11:26:37.0383333Z ##[endgroup]
+2026-12-28T11:26:37.0387790Z [command]/usr/bin/git sparse-checkout disable
+2026-12-28T11:26:37.0461651Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-28T11:26:37.0502495Z ##[group]Checking out the ref
+2026-12-28T11:26:37.0513715Z [command]/usr/bin/git checkout --progress --force -B ppo05-cloud-lab refs/remotes/origin/ppo05-cloud-lab
+2026-12-28T11:26:37.0582947Z Switched to a new branch 'ppo05-cloud-lab'
+2026-12-28T11:26:37.0591141Z branch 'ppo05-cloud-lab' set up to track 'origin/ppo05-cloud-lab'.
+2026-12-28T11:26:37.0597703Z ##[endgroup]
+2026-12-28T11:26:37.0647906Z [command]/usr/bin/git log -1 --format=%H
+2026-12-28T11:26:37.0681901Z 99dd8c44431919263382dfc314903f3d32ad3c2a
+2026-12-28T11:26:37.1047027Z ##[group]Run actions/download-artifact@v4
+2026-12-28T11:26:37.1048434Z with:
+2026-12-28T11:26:37.1049319Z   name: input
+2026-12-28T11:26:37.1050450Z   path: input/
+2026-12-28T11:26:37.1051407Z   merge-multiple: false
+2026-12-28T11:26:37.1052525Z   repository: MrFandore/Portirovanie_PO
+2026-12-28T11:26:37.1053756Z   run-id: 52285147474
+2026-12-28T11:26:37.1054722Z ##[endgroup]
+2026-12-28T11:26:37.2706167Z Downloading single artifact
+2026-12-28T11:26:37.2915151Z (node:2751) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-28T11:26:37.2918893Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-28T11:26:37.5768404Z Preparing to download the following artifacts:
+2026-12-28T11:26:37.5772869Z - input (ID: 18046670120, Size: 84830, Expected Digest: sha256:109ad7e4462e07fa040fcb6b0f468af1d2e601f280e00193fedba2a24937e2da)
+2026-12-28T11:26:37.8391988Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/5d6fedca-c7ac-8e73-ab67-3da36a7fc84b/workflow-job-run-91af1214-8bd8-50a2-9b10-09832af02ea1/artifacts/c96c6d5be8d08a12e7b5cdc1b207fa6b2430974c86803d8891675e76fd992c20.zip
+2026-12-28T11:26:37.8398018Z Starting download of artifact to: /home/runner/work/Portirovanie_PO/Portirovanie_PO/input
+2026-12-28T11:26:38.1307811Z (node:2751) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-28T11:26:38.2641052Z SHA256 digest of downloaded artifact is 109ad7e4462e07fa040fcb6b0f468af1d2e601f280e00193fedba2a24937e2da
+2026-12-28T11:26:38.2645499Z Artifact download completed successfully.
+2026-12-28T11:26:38.2648074Z Total of 1 artifact(s) downloaded
+2026-12-28T11:26:38.2650230Z Download artifact has finished successfully
+2026-12-28T11:26:38.2870026Z ##[group]Run python3 experiment.py map opt 8
+2026-12-28T11:26:38.2871544Z [36;1mpython3 experiment.py map opt 8[0m
+2026-12-28T11:26:38.2922214Z shell: /usr/bin/bash -e {0}
+2026-12-28T11:26:38.2923323Z ##[endgroup]
+2026-12-28T11:26:38.3402476Z PPO_METRIC {"run_id": "52285147474", "attempt": "1", "runner": "GitHub Actions 1000000106", "host": "runnervmdxvd2", "python": "3.12.3", "runner_environment": "github-hosted", "boot_sha256": "6d58221fe234b85b192d7738fe0aec9495343d85d4062e88daa65b8e8916ebe3", "stage": "map", "mode": "opt", "shard": 8, "input_sha256": "eb1f3ee05ef9cdf520b1341a76caaf6da71593fa7e56f37fcc5c52c751ecf9d5", "map_input": 1000, "map_output": 1000, "combine_input": 1000, "combine_output": 5, "shuffle_records": [3, 1, 1], "shuffle_bytes": [35, 10, 14], "started_utc": "2026-12-28T11:26:38.334712+00:00", "finished_utc": "2026-12-28T11:26:38.338697+00:00", "seconds": 0.0039811090000512195}
+2026-12-28T11:26:38.3593562Z ##[group]Run actions/upload-artifact@v4
+2026-12-28T11:26:38.3594777Z with:
+2026-12-28T11:26:38.3595624Z   name: map-8
+2026-12-28T11:26:38.3596683Z   path: mapout/
+2026-12-28T11:26:38.3597604Z   retention-days: 7
+2026-12-28T11:26:38.3598570Z   if-no-files-found: warn
+2026-12-28T11:26:38.3599601Z   compression-level: 6
+2026-12-28T11:26:38.3600618Z   overwrite: false
+2026-12-28T11:26:38.3601577Z   include-hidden-files: false
+2026-12-28T11:26:38.3602651Z ##[endgroup]
+2026-12-28T11:26:38.5384617Z (node:2766) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-28T11:26:38.5389602Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-28T11:26:38.5527529Z With the provided path, there will be 4 files uploaded
+2026-12-28T11:26:38.5557247Z Artifact name is valid!
+2026-12-28T11:26:38.5559517Z Root directory input is valid!
+2026-12-28T11:26:38.9287009Z Beginning upload of artifact content to blob storage
+2026-12-28T11:26:38.9521981Z (node:2766) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-28T11:26:39.2421615Z Uploaded bytes 930
+2026-12-28T11:26:39.3210791Z Finished uploading artifact content to blob storage!
+2026-12-28T11:26:39.3212777Z SHA256 digest of uploaded artifact zip is c9c5e6529d696096ea7fd7189e059ebec70ec43410621ff9c9ab6097c09fcc29
+2026-12-28T11:26:39.3213916Z Finalizing artifact upload
+2026-12-28T11:26:39.6937280Z Artifact map-8.zip successfully finalized. Artifact ID 18044958139
+2026-12-28T11:26:39.6938473Z Artifact map-8 has been successfully uploaded! Final size is 930 bytes. Artifact ID is 18044958139
+2026-12-28T11:26:39.6947565Z Artifact download URL: https://github.com/MrFandore/Portirovanie_PO/actions/runs/52285147474/artifacts/18044958139
+2026-12-28T11:26:39.7221286Z Post job cleanup.
+2026-12-28T11:26:39.8112106Z [command]/usr/bin/git version
+2026-12-28T11:26:39.8156171Z git version 2.56.1
+2026-12-28T11:26:39.8196847Z Temporarily overriding HOME='/home/runner/work/_temp/7add1cf2-c6d0-43a7-bacc-89a4f19963e8' before making global git config changes
+2026-12-28T11:26:39.8198752Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-28T11:26:39.8203299Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Portirovanie_PO/Portirovanie_PO
+2026-12-28T11:26:39.8245489Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-28T11:26:39.8287578Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-28T11:26:39.8564508Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-28T11:26:39.8618275Z http.https://github.com/.extraheader
+2026-12-28T11:26:39.8625072Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-28T11:26:39.8664532Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-28T11:26:39.8946874Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-28T11:26:39.9007007Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-28T11:26:39.9433021Z Cleaning up orphan processes
+2026-12-28T11:26:39.9796993Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/download-artifact@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,9 @@
+port, recovery, id: 15542 True 721
+Counter({(200, '18101', '15541'): 10, (200, '18102', '15541'): 10}) Hello from Yandex Cloud! DB version: PostgreSQL 16.2 on x
+Counter({(200, '18102', '15541'): 20}) Hello from Yandex Cloud! DB version: PostgreSQL 16.2 on x
+Counter({(503, '-', '-'): 1}) Database unavailable
+port, recovery, id: 15542 False 721
+Counter({(200, '18102', '15542'): 1}) Hello from Yandex Cloud! DB version: PostgreSQL 16.2 on x
+stop to first 200, seconds: 0.216
+Counter({(200, '18102', '15542'): 20}) Hello from Yandex Cloud! DB version: PostgreSQL 16.2 on x
+Counter({(200, '18101', '15542'): 10, (200, '18102', '15542'): 10}) Hello from Yandex Cloud! DB version: PostgreSQL 16.2 on x
